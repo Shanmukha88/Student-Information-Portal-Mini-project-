@@ -5,13 +5,6 @@ NeoCampus is a smart space for students to track attendance, academics, timetabl
 
 ---
 
-## 🚀 Live Demo
-
-> Add your GitHub Pages / Netlify link here  
-> Example: https://your-username.github.io/neocampus/
-
----
-
 ## ✨ Features
 
 - **Welcome Dashboard** — Clean hero section with college overview
