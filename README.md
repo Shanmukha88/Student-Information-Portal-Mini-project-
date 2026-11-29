@@ -31,9 +31,3 @@ NeoCampus is a smart space for students to track attendance, academics, timetabl
 | CSS3 | Styling, Layout, Responsive Design |
 | Flexbox & Grid | Layout System |
 | Unsplash Images | Hero, Profile & Gallery Images |
-
-No JavaScript, No Framework — 100% Beginner Friendly.
-
----
-
-## 📁 Project Structure
