@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeoCampus | Student Portal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0b1220;
+    color: #eef5ff;
+}
+
+/* Header */
+header {
+    background: #111d30;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #24364e;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #45d9e8;
+}
+
+nav a {
+    color: #d7e4f5;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #45d9e8;
+}
+
+/* Main container */
+.container {
+    width: 86%;
+    margin: auto;
+}
+
+/* Welcome section */
+.hero {
+    margin-top: 35px;
+    background: linear-gradient(110deg, #142a42, #153b4c);
+    border-radius: 20px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero h1 span {
+    color: #45d9e8;
+}
+
+.hero p {
+    color: #c3d3e3;
+    line-height: 1.7;
+}
+
+.hero img {
+    width: 270px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* Statistics */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.stat-card {
+    background: #152238;
+    padding: 24px;
+    border-radius: 15px;
+    border: 1px solid #263c57;
+}
+
+.stat-card h2 {
+    color: #45d9e8;
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #b8c8d9;
+    font-size: 14px;
+}
+
+/* Section headings */
+.section-title {
+    font-size: 23px;
+    margin: 35px 0 18px;
+    color: #45d9e8;
+}
+
+/* Main grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.panel {
+    background: #152238;
+    border: 1px solid #263c57;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.panel h3 {
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+/* Profile */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #45d9e8;
+}
+
+.profile p {
+    color: #bdccdc;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* Attendance */
+.progress {
+    background: #304258;
+    height: 10px;
+    border-radius: 20px;
+    margin: 10px 0 18px;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: #45d9e8;
+    border-radius: 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #34465d;
+    font-size: 14px;
+}
+
+th {
+    color: #45d9e8;
+}
+
+/* Timetable */
+.schedule-item {
+    padding: 14px;
+    background: #1c3048;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border-left: 4px solid #45d9e8;
+}
+
+.schedule-item p {
+    color: #bdccdc;
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+/* Notice */
+.notice {
+    padding: 15px;
+    border-bottom: 1px solid #34465d;
+    line-height: 1.6;
+}
+
+.notice small {
+    color: #45d9e8;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+/* Footer */
+footer {
+    background: #111d30;
+    text-align: center;
+    padding: 25px;
+    margin-top: 45px;
+    color: #aebed0;
+    font-size: 14px;
+}
+
+@media(max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 500px) {
+    .container {
+        width: 92%;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✦ NeoCampus</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#academics">Academics</a>
+        <a href="#schedule">Timetable</a>
+        <a href="#notices">Notices</a>
+    </nav>
+</header>
+
+<div class="container">
+
+<section class="hero" id="home">
+    <div>
+        <h1>Welcome to <span>NeoCampus</span></h1>
+        <p>Your smart space for learning, achievements and campus life.</p>
+        <p style="margin-top:15px;">Explore your academic journey and stay connected with your college activities.</p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=700" alt="College students studying together">
+</section>
+
+<section class="stats">
+    <div class="stat-card">
+        <h2>92%</h2>
+        <p>Attendance</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>8.7</h2>
+        <p>Current CGPA</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>06</h2>
+        <p>Subjects</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>04</h2>
+        <p>Upcoming Exams</p>
+    </div>
+</section>
+
+<h2 class="section-title" id="profile">Student Profile</h2>
+
+<section class="panel profile">
+    <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=300" alt="Student profile">
+    <div>
+        <h3>Student Name</h3>
+        <p>Roll Number: 24CSE001</p>
+        <p>Course: B.Tech Computer Science</p>
+        <p>Year: First Year</p>
+        <p>Department: CSE</p>
+    </div>
+</section>
+
+<h2 class="section-title">Academic Overview</h2>
+
+<div class="content-grid">
+
+    <section class="panel">
+        <h3>Attendance Tracker</h3>
+
+        <p>Python Programming – 95%</p>
+        <div class="progress"><span style="width:95%"></span></div>
+
+        <p>Mathematics – 90%</p>
+        <div class="progress"><span style="width:90%"></span></div>
+
+        <p>English – 88%</p>
+        <div class="progress"><span style="width:88%"></span></div>
+
+        <p>Web Development – 92%</p>
+        <div class="progress"><span style="width:92%"></span></div>
+    </section>
+
+    <section class="panel" id="academics">
+        <h3>Subject Performance</h3>
+
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td>Mathematics</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>A+</td>
+            </tr>
+            <tr>
+                <td>English</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Web Development</td>
+                <td>A+</td>
+            </tr>
+        </table>
+    </section>
+
+</div>
+
+<h2 class="section-title" id="schedule">Today's Timetable</h2>
+
+<section class="panel">
+    <div class="schedule-item">
+        <h3>09:00 AM – Mathematics</h3>
+        <p>Room 101 | Faculty: Mr. Kumar</p>
+    </div>
+
+    <div class="schedule-item">
+        <h3>10:00 AM – Python Programming</h3>
+        <p>Computer Lab 1 | Faculty: Mrs. Priya</p>
+    </div>
+
+    <div class="schedule-item">
+        <h3>11:30 AM – Web Development</h3>
+        <p>Computer Lab 2 | Faculty: Mr. Ravi</p>
+    </div>
+</section>
+
+<h2 class="section-title" id="notices">Campus Announcements</h2>
+
+<section class="panel">
+    <div class="notice">
+        <small>28 November 2026</small>
+        <p>Internal examination timetable will be announced soon.</p>
+    </div>
+
+    <div class="notice">
+        <small>26 November 2026</small>
+        <p>Registration is open for the annual technical fest.</p>
+    </div>
+
+    <div class="notice">
+        <small>24 November 2026</small>
+        <p>Students are encouraged to participate in coding activities.</p>
+    </div>
+</section>
+
+<h2 class="section-title">Life at NeoCampus</h2>
+
+<div class="gallery">
+    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=500" alt="Students on campus">
+    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=500" alt="Students in classroom">
+    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=500" alt="College learning">
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 NeoCampus Student Portal | Learn • Connect • Achieve</p>
+    <p style="margin-top:8px;">Contact: neocampus@example.com</p>
+</footer>
+
+</body>
+</html>
