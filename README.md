@@ -1,7 +1,16 @@
+# Web-Develepoment-Mini-Project
+
+*Name:* Mukkamala Shanmukha Sravya
+
+*Roll Number:* 26001403
+
+
 # ✦ NeoCampus | Student Portal
 
 A modern, responsive **Student Portal Website** built with pure **HTML & CSS**.  
 NeoCampus is a smart space for students to track attendance, academics, timetable, notices and campus life — all in one place.
+
+
 
 ---
 
